@@ -1,0 +1,9 @@
+node_modules/
+dist/
+build/
+coverage/
+.vite/
+.tmp/
+*.local
+.DS_Store
+Thumbs.db
